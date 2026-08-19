@@ -23,8 +23,11 @@ const Home = () => {
   return (
     <div className="home-container">
       <div className="hero-banner">
-        <h1>Welcome to ShopNest</h1>
-        <p>Discover the best products at unbeatable prices.</p>
+        <img 
+          src="\featured.png" 
+          alt="ShopNest Premium Banner" 
+          className="banner-image"
+        />
       </div>
       <h2>Featured Products</h2>
       {loading ? (
